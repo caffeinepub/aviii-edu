@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Teal primary: #1F7A73 → oklch(0.54 0.09 180) */
+    --primary: 0.54 0.09 180;
+    --primary-foreground: 1 0 0;
+
+    /* White background */
+    --background: 1 0 0;
+    --foreground: 0.18 0.02 265;
+
+    /* Light panel #F5F7FA */
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.02 265;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.02 265;
+
+    /* Secondary: light teal tint */
+    --secondary: 0.95 0.02 180;
+    --secondary-foreground: 0.54 0.09 180;
+
+    /* Muted: light gray #F5F7FA */
+    --muted: 0.97 0.005 245;
+    --muted-foreground: 0.54 0.015 265;
+
+    /* Accent: teal light */
+    --accent: 0.93 0.03 180;
+    --accent-foreground: 0.4 0.09 180;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+
+    --border: 0.92 0.005 245;
+    --input: 0.92 0.005 245;
+    --ring: 0.54 0.09 180;
+
+    --chart-1: 0.54 0.09 180;
+    --chart-2: 0.2 0.04 240;
+    --chart-3: 0.65 0.15 145;
+    --chart-4: 0.7 0.18 60;
+    --chart-5: 0.6 0.2 30;
+
+    /* Navy sidebar #0B1F33 → oklch(0.20 0.04 240) */
+    --sidebar: 0.2 0.04 240;
+    --sidebar-foreground: 0.95 0.005 245;
+    --sidebar-primary: 0.54 0.09 180;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.28 0.04 240;
+    --sidebar-accent-foreground: 0.95 0.005 245;
+    --sidebar-border: 0.3 0.04 240;
+    --sidebar-ring: 0.54 0.09 180;
+
+    /* Custom app tokens */
+    --navy: 0.2 0.04 240;
+    --teal: 0.54 0.09 180;
+    --teal-light: 0.93 0.03 180;
+  }
+
+  .dark {
+    --background: 0.145 0 0;
+    --foreground: 0.985 0 0;
+    --card: 0.205 0 0;
+    --card-foreground: 0.985 0 0;
+    --popover: 0.269 0 0;
+    --popover-foreground: 0.985 0 0;
+    --primary: 0.6 0.1 180;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.269 0 0;
+    --secondary-foreground: 0.985 0 0;
+    --muted: 0.269 0 0;
+    --muted-foreground: 0.708 0 0;
+    --accent: 0.371 0 0;
+    --accent-foreground: 0.985 0 0;
+    --destructive: 0.704 0.191 22.216;
+    --destructive-foreground: 0.205 0 0;
+    --border: 1 0 0 / 10%;
+    --input: 1 0 0 / 15%;
+    --ring: 0.6 0.1 180;
+    --sidebar: 0.18 0.04 240;
+    --sidebar-foreground: 0.985 0 0;
+    --sidebar-primary: 0.6 0.1 180;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.269 0 0;
+    --sidebar-accent-foreground: 0.985 0 0;
+    --sidebar-border: 1 0 0 / 10%;
+    --sidebar-ring: 0.6 0.1 180;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
